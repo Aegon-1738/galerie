@@ -1,0 +1,32 @@
+
+
+
+form{
+    height:50vh;
+    width:20%;
+    border: 1px dotted orange;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+input{
+    width:100%;
+    padding:10px;
+    outline-color: orange;
+    /* border-radius:20px; */
+}
+input::placeholder{
+    color:black;
+   
+}
+#one{
+    height:90vh;
+    background-color: blanchedalmond;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}

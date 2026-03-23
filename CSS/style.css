@@ -1,0 +1,101 @@
+#compte1{
+    height:70vh;
+    background-image: url("../IMAGES/image.jpg");
+    background-position:center;
+    background-size: cover;
+    /* background-color: red; */
+    
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#compte2{
+    height:50vh;
+
+}
+
+[class*="col"]{
+ /* margin-bottom: 10px; */
+       
+}
+
+/* .custom-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+} */
+
+/* .custom-card img {
+  transition: transform 0.4s ease;
+  width: 100%;
+  height: auto;
+} */
+
+/* Zoom au hover */
+/* .custom-card:hover img {
+  transform: scale(1.1);
+} */
+
+/* Overlay */
+/* .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-size: 20px;
+} */
+
+/* Apparition overlay */
+/* .custom-card:hover .overlay {
+  opacity: 1;
+} */
+.custom-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.custom-card img {
+  transition: transform 0.4s ease;
+  width: 100%;
+  height:300px;
+}
+
+/* Zoom au hover */
+.custom-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  top:0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-size: 20px;
+
+}
+
+/* Apparition overlay */
+.custom-card:hover .overlay {
+  opacity: 1;
+}
+#ins
